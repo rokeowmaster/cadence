@@ -37,11 +37,6 @@ const About = () => {
             <p className="text-gray-400">Founder & Director</p></div>
 
           <div className="bg-gray-700 p-4 rounded-xl shadow-lg text-center">
-            <img src="/project-organizer.jpg" alt="Actor 3" className="rounded-full w-32 h-32 mx-auto mb-4" />
-            <h3 className="text-xl font-semibold">Shanice Oduk</h3>
-            <p className="text-gray-400">Production Designer and Marketer</p></div>
-
-          <div className="bg-gray-700 p-4 rounded-xl shadow-lg text-center">
             <img src="/production-manager.jpg" alt="Actor 2" className="rounded-full w-32 h-32 mx-auto mb-4" />
             <h3 className="text-xl font-semibold">Shawn Alex</h3>
             <p className="text-gray-400">Production Manager</p></div>
